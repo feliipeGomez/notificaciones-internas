@@ -1,0 +1,10 @@
+{
+  "name": "notificaciones-api",
+  "version": "0.1.0",
+  "description": "Backend de notificaciones internas",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js"
+  }
+}
